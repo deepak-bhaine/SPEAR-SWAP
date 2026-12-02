@@ -2,10 +2,10 @@
 	"schemaVersion": 1,
 	"id": "modid",
 	"version": "${version}",
-	"name": "Example Mod",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"name": "SPEAR SWAP MOD",
+	"description": "This mod help you to improve spear swap",
 	"authors": [
-		"Me!"
+		"FALCO YT"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
